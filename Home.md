@@ -1,1 +1,3 @@
-Welcome to the wigedev-fitness-log wiki!
+## Table of Contents
+
+- [Initial Site Design](https://github.com/garywige/wigedev-fitness-log/wiki/Initial-Site-Design)
