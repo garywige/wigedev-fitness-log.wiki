@@ -1,3 +1,3 @@
 # Entity Relationship Diagram
 
-(ERD)[https://google.com]
+[ERD](https://github.com/garywige/wigedev-fitness-log/issues/8)
